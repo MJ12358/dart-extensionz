@@ -19,7 +19,7 @@ dependencies:
 
 dev_dependencies:
   # dart run coverage:test_with_coverage
-  coverage: 1.16.0
+  coverage: 1.16.2
   dart_lintz: 2.2.0
   file: 7.0.1
   path: 1.9.1
